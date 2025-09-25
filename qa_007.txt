@@ -1,0 +1,3 @@
+How do I recover my account if I log out by mistake?
+
+Go to "Sign Up for PersonalID" and enter the same phone number you used before. You'll need your backup code to log in.

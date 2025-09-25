@@ -1,0 +1,3 @@
+Is it safe to clear the app cache if it's misbehaving?
+
+Yes, clearing app cache is safe and can resolve issues without affecting your personal data.

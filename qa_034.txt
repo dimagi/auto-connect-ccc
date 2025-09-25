@@ -1,0 +1,3 @@
+What if the house has no members?
+
+Skip that house and proceed to the next one.

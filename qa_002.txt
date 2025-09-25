@@ -1,0 +1,3 @@
+What is the correct app version to use?
+
+Always use the latest released version of the app. Check with your organization or manager for the current version. You can also check your app version in the "About CommCare" section in settings.

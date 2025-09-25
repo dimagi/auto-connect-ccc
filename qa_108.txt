@@ -1,0 +1,3 @@
+Why is my form submission taking too long to upload?
+
+Move to an area with good data connectivity for syncing.

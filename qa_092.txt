@@ -1,0 +1,3 @@
+How do I know the app is syncing properly?
+
+The app will notify you with "form sent successfully" messages.

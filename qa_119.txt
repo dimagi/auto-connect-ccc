@@ -1,0 +1,3 @@
+Who is responsible for approving my weekly targets?
+
+Connect automatically approves visits meeting verification criteria. Your Network Manager reviews flagged visits.

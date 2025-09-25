@@ -1,0 +1,3 @@
+Is there a help document in the app?
+
+In some Connect programs help document is included. Dimagi is planning to introduce it in all the Connect programs.

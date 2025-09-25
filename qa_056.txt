@@ -1,0 +1,3 @@
+Are screenshots required for reporting issues?
+
+Yes, screenshots and recordings help quickly diagnose and understand issues.

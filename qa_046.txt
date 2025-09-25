@@ -1,0 +1,3 @@
+What happens if my submission is flagged?
+
+It will be reviewed. If all criteria are met, it will be approved; otherwise, it will be rejected.

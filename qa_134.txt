@@ -1,0 +1,3 @@
+Why are some of my visits not visible for payment?
+
+Ensure you've submitted all forms and synced data to the server. Only verified visits are eligible for payment.

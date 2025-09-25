@@ -1,0 +1,3 @@
+Do we submit empty forms for empty houses?
+
+No, make a note in the app and move to the next house.

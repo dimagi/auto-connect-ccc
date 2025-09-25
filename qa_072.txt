@@ -1,0 +1,3 @@
+Is there a grace period after the deadline?
+
+No, treat deadlines as final.

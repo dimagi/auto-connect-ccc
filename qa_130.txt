@@ -1,0 +1,3 @@
+Why does the app sometimes run slowly?
+
+Update both the app and your device. Ensure adequate phone specifications.

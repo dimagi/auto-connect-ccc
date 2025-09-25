@@ -1,0 +1,3 @@
+How often are we audited for accuracy and performance?
+
+Analysis is conducted weekly.

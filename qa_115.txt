@@ -1,0 +1,3 @@
+What's the difference between "under review" and "rejected" status?
+
+"Under review" means your visit has potential quality issues and may be approved or rejected. "Rejected" cases aren't paid and likely miss key components or data.

@@ -1,0 +1,3 @@
+What are common reasons for data rejection?
+
+Poor data quality or suspected fake data are common reasons for rejection.

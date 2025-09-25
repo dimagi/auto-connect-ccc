@@ -1,0 +1,3 @@
+What is the difference between ConnectID and PersonalID?
+
+There is no difference - ConnectID has been renamed to PersonalID. They are the same system.

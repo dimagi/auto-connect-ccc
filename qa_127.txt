@@ -1,0 +1,3 @@
+Why does CommCare log me out while I'm using it?
+
+Try updating the app to resolve automatic logout issues.

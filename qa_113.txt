@@ -1,0 +1,3 @@
+What's the best way to improve GPS accuracy in low-connectivity areas?
+
+Stay still and let the app capture your location before proceeding. Don't move from the GPS capture page until it's completed.

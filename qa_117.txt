@@ -1,0 +1,3 @@
+What happens if I mistakenly duplicate data?
+
+One of the duplicate cases will be flagged and rejected.

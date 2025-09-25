@@ -1,0 +1,3 @@
+Why is my test submission not showing on the dashboard?
+
+You need to synchronize the app. Press the "Sync with Server" option on the Home Screen.

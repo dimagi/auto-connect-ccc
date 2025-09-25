@@ -1,0 +1,3 @@
+How will I be monitored or audited during implementation?
+
+You'll be monitored based on verification criteria mentioned in the Connect opportunity.

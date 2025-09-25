@@ -1,0 +1,3 @@
+Why is my GPS not detecting my location accurately?
+
+Ensure GPS is set to high accuracy and your phone has adequate battery. Stay still while the GPS locks onto your location. If issues persist, create a screen recording and share it with your supervisor.

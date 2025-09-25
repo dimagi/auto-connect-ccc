@@ -1,0 +1,3 @@
+Who validates the data for payment?
+
+The Dimagi Programme Management team validates data for payment.

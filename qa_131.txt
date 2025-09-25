@@ -1,0 +1,3 @@
+Why does the app show 'close and wait'?
+
+Update the app - this may also be a network connectivity issue.

@@ -1,0 +1,3 @@
+How long does it take for the app to update after claiming?
+
+Updates happen immediately after claiming an opportunity.

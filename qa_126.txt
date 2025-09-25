@@ -1,0 +1,3 @@
+Why does CommCare keep showing 'Close app' or 'Wait'? Sometimes clicking 'Wait' doesn't work.
+
+This is often a network problem. Try updating the app or restarting your phone.

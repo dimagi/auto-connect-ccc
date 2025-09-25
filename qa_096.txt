@@ -1,0 +1,3 @@
+How do I update the app to the latest version?
+
+On the home screen, tap the three dots in the top right corner, then select "Update App". If a new version is available, you'll see the update option. If you're on the latest version, it will show "App is up to date".

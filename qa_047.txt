@@ -1,0 +1,3 @@
+Will there be deductions for errors in data?
+
+Forms with improper or incomplete data will not be paid for.

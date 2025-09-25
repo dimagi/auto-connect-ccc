@@ -1,0 +1,3 @@
+Why don't I see "Sign up for ConnectID" on the app?
+
+In the latest version of CommCare Connect, "Sign up for ConnectID" has been replaced with "Sign up with PersonalID".

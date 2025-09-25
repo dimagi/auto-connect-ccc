@@ -1,0 +1,3 @@
+What happens during a data audit?
+
+Underperforming FLWs receive warnings. Without improvement, they may be suspended.

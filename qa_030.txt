@@ -1,0 +1,3 @@
+What should I do if the app crashes?
+
+Try updating the app and ensure you have good internet access. If the issue persists, contact your supervisor.

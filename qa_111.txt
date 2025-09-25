@@ -1,0 +1,3 @@
+Why am I logged out automatically after some time?
+
+The app automatically logs you out for security purposes and to protect sensitive data, especially after periods of inactivity.

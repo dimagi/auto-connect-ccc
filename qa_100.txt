@@ -1,0 +1,3 @@
+What if my submitted visits are not showing as approved?
+
+Sync the app first. If visits still aren't approved, contact your supervisor - there may be errors in your forms flagging them for verification.

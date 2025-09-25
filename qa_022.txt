@@ -1,0 +1,3 @@
+Why does the opportunity disappear after accepting?
+
+It should still appear in the Connect Menu, but you don't need to see it constantly once you can access the service delivery app.
